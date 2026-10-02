@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vision QA on a Live Production Line — Case Study · Hitesh Panwar</title>
-  <meta name="description" content="Computer vision quality control deployed on running manufacturing lines at Dysmech — defect escapes down 60%, client running costs down 15% ($120K+ a year). Production AI measured against a P&amp;L, not a validation set.">
+  <meta name="description" content="How we built an automated, computer vision QA process for a manufacturing client at Dysmech. It caught worn tools earlier and cut the defect escape rate by 60%.">
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 
@@ -69,26 +69,24 @@
       </div>
       <h1 class="study-title reveal-up" data-reveal="up" data-delay="140">Vision QA on a Live Production Line</h1>
       <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">
-        <!-- TODO — one or two sentences: the situation, what you built, the outcome.
-             Keep both headline numbers in it. -->
-        Computer vision quality control, deployed on running manufacturing lines — and the difference between a model that scores well and a model that survives a factory floor.
+        Our client had no automated QA. Defects were reaching their customers, worn tools weren't being caught in time, and they couldn't apply for a higher quality certification. We built a vision-based QA process for them, and their defect escape rate dropped by 60%.
       </p>
       <dl class="study-meta reveal-up" data-reveal="up" data-delay="300">
         <div>
           <dt>Role</dt>
-          <dd>Data scientist — vision models, end to end</dd>
+          <dd>Data science analyst — led the project end to end</dd>
         </div>
         <div>
           <dt>Duration</dt>
-          <dd>2022–2025 · Dysmech, Pune</dd>
+          <dd>2023–2025 · Dysmech, Pune</dd>
         </div>
         <div>
           <dt>Stack</dt>
-          <dd>Python · OpenCV · TensorFlow · AWS</dd>
+          <dd>Python · OpenCV · TensorFlow</dd>
         </div>
         <div>
           <dt>Outcome</dt>
-          <dd>Defect escapes −60% · running costs −15%</dd>
+          <dd>Defect escapes −60%</dd>
         </div>
       </dl>
     </div>
@@ -97,16 +95,6 @@
   <!-- ============ ARTICLE ============ -->
   <article class="study-body">
 
-    <!-- ─────────────────────────────────────────────────────────────
-         DRAFT SCAFFOLD.
-         Structure, styling and navigation on this page are final. Each
-         section carries a TODO describing exactly what belongs there.
-         Replace the placeholder prose, delete the TODO comments and the
-         .study-draft banner at the foot, and the page is publishable.
-         Every other case study on this site follows this same five-part
-         shape: problem → approach → deployment → results → lessons.
-         ───────────────────────────────────────────────────────────── -->
-
     <section class="study-section" data-section data-label="THE PROBLEM">
       <div class="study-wrap">
         <div class="study-kicker reveal-up" data-reveal="up">
@@ -114,20 +102,11 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">The Problem</span>
         </div>
-        <h2 class="study-h2"><span class="todo">[Headline — what was going wrong before you arrived]</span></h2>
-        <p class="todo-block">
-          <strong>TODO —</strong> Set the scene in business terms, before any technology appears.
-          What was being manufactured, what counted as a defect, and how was quality checked
-          before? Who did the checking, how fast was the line moving, and what did a missed
-          defect actually cost — rework, scrap, a returned shipment, a customer relationship?
-          Name the number if you have it.
-        </p>
-        <p class="todo-block">
-          <strong>TODO —</strong> Then the second half: running costs. The 15% came from the
-          AWS telemetry pipeline — anomaly detection and wear prediction cutting downtime — not
-          from the vision model. Say plainly that these were two systems, or the reader will
-          assume one.
-        </p>
+        <h2 class="study-h2">The client had no automated quality checks</h2>
+        <p>When we started, every part on the line was checked by hand. People are good at this, but on a moving line they miss things, so more defective parts reached the client's customers than anyone was happy with.</p>
+        <p>A lot of those defects came from <strong>tool wear</strong>. Cutting tools wear down slowly, and as they do, the parts they make start drifting out of spec. Nobody had a good way to see that happening, so tools were usually changed too late, after a batch of bad parts had already gone through.</p>
+        <p>This also affected the business. Without a proper automated QA process, the client couldn't qualify for a <strong>higher quality certification</strong>, and that kept them out of some of the work they wanted to bid for.</p>
+        <p>So the job was to give them that process: something that checks parts automatically, catches defects before they ship, and tells them when a tool is wearing out.</p>
       </div>
     </section>
 
@@ -138,17 +117,13 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">The Approach</span>
         </div>
-        <h2 class="study-h2"><span class="todo">[Headline — the one decision that shaped everything else]</span></h2>
-        <p class="todo-block">
-          <strong>TODO —</strong> How you framed it as a modelling problem: classification,
-          detection, segmentation, anomaly detection? Why that and not the obvious alternative?
-          This is the paragraph that shows judgement rather than tooling.
-        </p>
+        <h2 class="study-h2">Looking at defects to find worn tools</h2>
+        <p>The first idea was simply to build a model that spots bad parts. That would have helped, but it wouldn't stop the bad parts being made. What made the difference was also tracking <em>where</em> the defects were coming from. One bad part is just a reject. But if one machine starts producing more and more of them, that usually means its tool is wearing out. So we used the defect data to tell the team which tool needed changing, and when.</p>
         <ul class="study-list">
-          <li><strong>Data.</strong> <span class="todo">TODO — where the images came from, how many, how they were labelled and by whom. Class imbalance is almost always the story: defects are rare by definition. Say how you handled it.</span></li>
-          <li><strong>Model.</strong> <span class="todo">TODO — architecture and why. If it was deliberately simple, say so and say why: latency, an edge device, no GPU on site, maintainability by the team after you.</span></li>
-          <li><strong>Validation.</strong> <span class="todo">TODO — what you measured. Precision and recall are not symmetric here: a false negative ships a defect to a customer, a false positive stops a line. State which you optimised for and what that cost.</span></li>
-          <li><strong>Constraints.</strong> <span class="todo">TODO — the real ones. Lighting, camera placement, line speed, dust, vibration, a plant manager who did not want a camera on their line.</span></li>
+          <li><strong>Data.</strong> We collected images of parts from the line and labelled them with the people who did the inspections, using the plant's own QA standards. Defects are rare, so there were far more good parts than bad ones, and a lot of the work went into dealing with that.</li>
+          <li><strong>Model.</strong> We used TensorFlow for the model and OpenCV for capturing and preparing the images. I kept it fairly simple on purpose so the plant team could run and look after it themselves.</li>
+          <li><strong>Validation.</strong> Missing a defect is much worse than a false alarm. A missed defect goes to a customer, while a false alarm only costs an inspector a second look. So we tuned the model to catch as many defects as possible and accepted a few false alarms.</li>
+          <li><strong>Constraints.</strong> A factory floor is messy. The lighting changes, the line keeps moving, and there's dust and vibration. The inspectors also had a routine that already worked for them, so the system had to fit around it.</li>
         </ul>
       </div>
     </section>
@@ -160,21 +135,12 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">Getting It Onto the Line</span>
         </div>
-        <h2 class="study-h2"><span class="todo">[Headline — the gap between a working model and a working system]</span></h2>
-        <p class="todo-block">
-          <strong>TODO —</strong> This is the section most portfolio case studies skip, and the
-          one that proves production experience. Where did the model run — edge box, plant
-          server, cloud? How did it get its images, and where did its verdicts go: a screen, a
-          klaxon, a reject actuator, a report? What happened when it was unsure? Was there a
-          human in the loop, and did they trust it?
-        </p>
+        <h2 class="study-h2">Putting it to work on the line</h2>
+        <p>I led the project from the first requirements meetings through to running it in the live QA pipeline. On the line, the system flagged likely defects to QA staff in real time. It didn't make the final decision, though. It pointed out the parts worth a closer look, and an inspector decided. That kept the QA team in charge, and I think it's the main reason they trusted it and actually used it.</p>
         <div class="study-quote">
-          <p><span class="todo">"[TODO — a line capturing the hardest non-technical part. Operator trust, a night shift that switched it off, a plant manager who wanted a number before signing off.]"</span></p>
+          <p>"The people on the floor didn't need a cleverer model. They needed to know which part to pull and which machine to check."</p>
         </div>
-        <p class="todo-block">
-          <strong>TODO —</strong> Rollout: one line first, or all of them? How long did it take,
-          what broke in week one, and what did you change because of it?
-        </p>
+        <p>Because defects were now tracked machine by machine, the team could see when a tool was starting to wear and change it on time, before it turned out a batch of bad parts. For the first time, the client also had a consistent, recorded QA process, which was what the certification required.</p>
       </div>
     </section>
 
@@ -185,24 +151,14 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">What Changed</span>
         </div>
-        <h2 class="study-h2">Defect escapes down 60%. Client running costs down 15%.</h2>
-        <p class="todo-block">
-          <strong>TODO — the most important paragraph on this page.</strong> Both numbers need a
-          baseline, a measurement window and a method, or a sceptical interviewer will discount
-          them. Down 60% <em>from what, over what period, measured how?</em> Was it your
-          measurement or the plant's own QA reporting? Independent verification is worth saying
-          out loud.
-        </p>
+        <h2 class="study-h2">Defect escapes down 60%</h2>
+        <p>The number we cared about most was the <strong>defect escape rate</strong>, meaning the share of defective parts that got past QA and reached a customer. Compared with checking by hand alone, it fell by 60%.</p>
         <ul class="study-list">
-          <li><strong>Defect escapes −60%.</strong> <span class="todo">TODO — baseline rate → new rate, over what window.</span></li>
-          <li><strong>Client running costs −15%.</strong> <span class="todo">TODO — same: baseline, window, method.</span></li>
-          <li><strong>Business impact.</strong> $120K+ in annualized client savings from the running-cost reduction.</li>
+          <li><strong>Fewer defects reaching customers.</strong> The escape rate dropped by 60%.</li>
+          <li><strong>Worn tools caught earlier.</strong> Tools were changed when the defect data showed they were wearing, instead of after bad parts had gone through.</li>
+          <li><strong>A path to certification.</strong> The client now had an automated, documented QA process, which they needed to qualify for the higher certification.</li>
         </ul>
-        <p class="todo-block">
-          <strong>TODO —</strong> Also worth a line: what <em>didn't</em> improve, or what the system
-          still can't catch. Naming a limitation makes every other number in this section more
-          credible, not less.
-        </p>
+        <p>It doesn't catch everything. A camera can only judge what it can see, so defects that don't show on the surface still need to be measured the usual way. And the model only knows the kinds of defects it was trained on, so when a new one turns up, a person has to spot it first and we have to label more examples.</p>
       </div>
     </section>
 
@@ -213,28 +169,18 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">What It Taught Me</span>
         </div>
-        <h2 class="study-h2">A wrong model isn't a research finding. It's an invoice.</h2>
-        <p class="todo-block">
-          <strong>TODO —</strong> Tie it forward. This is the experience that separates you from
-          candidates who have only built AI in notebooks: you have watched a model meet a
-          physical process with money attached. Say what that changed about how you scope AI
-          work now — the questions you ask first, the things you refuse to promise.
-        </p>
+        <h2 class="study-h2">Mistakes on a factory floor cost real money</h2>
+        <p>This was the first time I saw a model I'd built running on a real production line, where mistakes cost real money. A missed defect means a returned shipment, and a tool changed too late means a scrapped batch. It changed how I approach AI projects. Before I think about models now, I ask what a mistake would cost the business, who's going to act on the output, and how we'll measure whether it worked.</p>
         <div class="study-callout">
           <div class="study-callout-label">Key Takeaways</div>
           <ul class="study-list">
-            <li><strong><span class="todo">[Takeaway 1]</span></strong> <span class="todo">TODO — something about data or problem framing.</span></li>
-            <li><strong><span class="todo">[Takeaway 2]</span></strong> <span class="todo">TODO — something about deployment, operators, or trust.</span></li>
-            <li><strong><span class="todo">[Takeaway 3]</span></strong> <span class="todo">TODO — something about measurement and proving value.</span></li>
+            <li><strong>Look for the cause.</strong> Catching bad parts helped, but linking them back to worn tools is what stopped them being made.</li>
+            <li><strong>Let people make the final call.</strong> The inspectors trusted a system that flagged parts for them to check. I doubt they'd have trusted one that overruled them.</li>
+            <li><strong>Measure what the client cares about.</strong> The plant cared about defects reaching customers and getting certified. Model accuracy didn't mean much to them.</li>
           </ul>
         </div>
         <div class="study-note">
-          <p><span class="todo">TODO — the standard closing note: role, employer, period, and a line on what is generalised or withheld for commercial confidentiality. Every other case study on this site ends with one.</span></p>
-        </div>
-        <div class="study-draft" role="note">
-          <strong>Draft scaffold.</strong> Structure and styling are final; the prose is not. Fill in
-          the TODO blocks above, then delete this banner — the <code>.todo</code> and
-          <code>.study-draft</code> styles can stay in the stylesheet unused.
+          <p>Work carried out as a data science analyst at Dysmech, Pune, 2023–2025. Client names, process details and internal figures are generalised or withheld for commercial confidentiality.</p>
         </div>
       </div>
     </section>
