@@ -6,8 +6,8 @@
 
 ## Where to start
 
-- [Vision QA on a live production line](https://hiteshpanwar1029.github.io/case-studies/vision-qa.html): the computer vision project that cut defect escapes by 60%
 - [Evaluating AI model outputs](https://hiteshpanwar1029.github.io/case-studies/evaluating-models.html): how AI models get things wrong, and which mistakes are easy to miss
+- [Vision QA on a live production line](https://hiteshpanwar1029.github.io/case-studies/vision-qa.html): the computer vision project that cut defect escapes by 60%
 - [JobPilot](https://hiteshpanwar1029.github.io/projects/jobpilot.html): the job search tool I use every day
 
 ## How it is built
