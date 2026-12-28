@@ -147,3 +147,8 @@
   .proj-outcome { border-right: none; border-bottom: 1px solid rgba(var(--fg-rgb), 0.08); }
   .proj-outcome:last-child { border-bottom: none; }
 }
+
+.shots-note { font-size: 0.95rem; color: var(--tan); }
+.shots--phone { grid-template-columns: repeat(3, 1fr); }
+.shots--phone .shot-body { aspect-ratio: 390 / 700; }
+@media (max-width: 768px) { .shots--phone { grid-template-columns: 1fr; max-width: 320px; } }

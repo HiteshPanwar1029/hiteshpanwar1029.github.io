@@ -336,3 +336,13 @@
   font-family: var(--font-mono);
   color: var(--tan);
 }
+
+/* ---------- App and code links under a project header ---------- */
+.study-links { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+.study-link {
+  font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.04em;
+  color: var(--fg); text-decoration: none;
+  border: 1px solid rgba(var(--fg-rgb), 0.35); border-radius: 2px;
+  padding: 12px 18px; transition: border-color 0.2s ease, color 0.2s ease;
+}
+.study-link:hover, .study-link:focus-visible { border-color: var(--accent); }

@@ -1022,3 +1022,9 @@
   font-family: var(--font-mono);
   font-size: 12px; letter-spacing: 0.1em; color: var(--tan);
 }
+
+/* ---------- Project cards with several links, or none ---------- */
+.proj-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.proj-link--multi::after { content: none; }          /* each link is its own target */
+.proj-card--plain, .proj-card--plain.is-shown:hover { cursor: default; }
+.sk-stat-num--text { white-space: nowrap; }
