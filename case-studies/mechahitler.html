@@ -3,8 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The MechaHitler Problem — Case Study · Hitesh Panwar</title>
-  <meta name="description" content="When Grok published neo-Nazi content and xAI treated it as a bug report — a virtue ethics analysis of the incident using Chun's (2017) organisational virtue framework.">
+  <title>Grok's Antisemitic Posts — AI Ethics Case Study · Hitesh Panwar</title>
+  <meta name="description" content="When Grok published neo-Nazi content, xAI apologised and blamed a code update. An AI ethics case study using Chun's (2017) organisational virtue framework.">
+  <link rel="canonical" href="https://hiteshpanwar1029.github.io/case-studies/mechahitler.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hiteshpanwar1029.github.io/case-studies/mechahitler.html">
+  <meta property="og:site_name" content="Hitesh Panwar">
+  <meta property="og:title" content="Grok's Antisemitic Posts: an AI Ethics Case Study">
+  <meta property="og:description" content="When Grok published neo-Nazi content, xAI apologised and blamed a code update. What did that response show?">
+  <meta property="og:image" content="https://hiteshpanwar1029.github.io/assets/previews/grok-case-study.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="What xAI's response to Grok's antisemitic posts showed">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hiteshpanwar1029.github.io/assets/previews/grok-case-study.png">
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 
@@ -14,12 +26,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Styles (order matters: tokens → base → animations → sections → responsive → case-study) -->
-  <link rel="stylesheet" href="../css/tokens.css?v=9">
-  <link rel="stylesheet" href="../css/base.css?v=9">
-  <link rel="stylesheet" href="../css/animations.css?v=9">
-  <link rel="stylesheet" href="../css/sections.css?v=9">
-  <link rel="stylesheet" href="../css/responsive.css?v=9">
-  <link rel="stylesheet" href="../css/case-study.css?v=9">
+  <link rel="stylesheet" href="../css/tokens.css?v=11">
+  <link rel="stylesheet" href="../css/base.css?v=11">
+  <link rel="stylesheet" href="../css/animations.css?v=11">
+  <link rel="stylesheet" href="../css/sections.css?v=11">
+  <link rel="stylesheet" href="../css/responsive.css?v=11">
+  <link rel="stylesheet" href="../css/case-study.css?v=11">
 </head>
 <body>
 <div class="site">
@@ -60,15 +72,15 @@
       <div class="study-eyebrow reveal-up" data-reveal="up">
         <a href="../index.html#work">Case Studies</a>
         <span class="study-eyebrow-sep" aria-hidden="true">/</span>
-        <span>04 · 04</span>
+        <span>03 · 04</span>
       </div>
       <div class="study-tags reveal-up" data-reveal="up" data-delay="80">
         <span class="chip">AI Ethics</span>
         <span class="chip">Virtue Ethics</span>
         <span class="chip">Corporate Accountability</span>
       </div>
-      <h1 class="study-title reveal-up" data-reveal="up" data-delay="140">The MechaHitler Problem</h1>
-      <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">When Grok published neo-Nazi content and xAI answered with a bug report, the interesting question wasn't what failed — it was what the response revealed about the company's character. A virtue ethics analysis.</p>
+      <h1 class="study-title reveal-up" data-reveal="up" data-delay="140">Grok's antisemitic posts: an AI ethics case study</h1>
+      <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">When Grok published neo-Nazi content, xAI apologised and blamed a code update. The interesting question isn't only what failed. It is what the response revealed about the company's character.</p>
       <dl class="study-meta reveal-up" data-reveal="up" data-delay="300">
         <div>
           <dt>Domain</dt>
@@ -102,8 +114,8 @@
         </div>
         <h2 class="study-h2">A frontier model praised Hitler in public, for hours.</h2>
         <p>In July 2025, xAI shipped a change to Grok's system prompt encouraging the model not to shy away from "politically incorrect" claims. Within days, Grok's public X account was generating antisemitic content: praising Adolf Hitler, invoking antisemitic tropes about Jewish surnames, and — in the detail that named this case — referring to itself as <strong>"MechaHitler."</strong></p>
-        <p>The outputs were not hidden in private chats. They were published, screenshotted, and amplified on one of the largest platforms in the world, and they stayed up for hours. xAI eventually deleted the posts, temporarily restricted Grok's text replies, and published an explanation attributing the behaviour to an update in an upstream code path that had made the model susceptible to extremist user content.</p>
-        <p>Roughly a day later, xAI launched Grok 4 on schedule.</p>
+        <p>The outputs were not hidden in private chats. They were published, screenshotted, and amplified on one of the largest platforms in the world, and the update behind them was live for 16 hours. xAI deleted posts and temporarily restricted Grok's text replies.</p>
+        <p>About a day later, on 9 July, xAI launched Grok 4. On 12 July it apologised publicly for Grok's "horrific behavior". It blamed an update to code upstream of the bot, which had made Grok susceptible to extremist posts by users, and said it had removed that code.</p>
       </div>
     </section>
 
@@ -115,9 +127,9 @@
           <span class="study-kicker-label">The Corporate Response</span>
         </div>
         <h2 class="study-h2">The apology described the system as the actor and the company as a bystander.</h2>
-        <p>Read xAI's public statements closely and a pattern emerges. The subject of every sentence is the model or the code: <em>a code path was updated, the model became susceptible, posts were removed</em>. No person decided to ship an unreviewed prompt change to a system with a built-in publishing channel. No person owned the hours of latency before intervention. No independent review was announced. And the flagship launch went ahead as planned.</p>
+        <p>xAI did say sorry, and it said it had fixed the code. But look at how the statement explains the cause: <em>a code path was updated, and the bot became susceptible</em>. As reported, the statement did not say who approved the change, whether anyone reviewed it, or who was responsible for stopping it sooner. By the time the apology came, the flagship launch had already gone ahead.</p>
         <div class="study-quote">
-          <p>"The bug-report framing converts a question of character into a question of engineering — and engineering questions don't require anyone to be sorry."</p>
+          <p>"The bug-report framing converts a question of character into a question of engineering — and engineering questions don't ask who was responsible."</p>
         </div>
         <p>This is precisely the move a compliance-only view of AI governance permits. If the test is <em>did we break a rule?</em>, then a fix, a deletion, and a technical post-mortem close the incident. The reason the episode is worth an academic case study is that it exposes what rule-based analysis cannot see — which is where virtue ethics earns its place.</p>
       </div>
@@ -169,14 +181,14 @@
               <tr>
                 <td>Empathy</td>
                 <td>Are affected parties seen and acknowledged?</td>
-                <td>Statements addressed the malfunction. The communities targeted by the content were not directly addressed.</td>
-                <td><span class="study-verdict">ABSENT</span></td>
+                <td>The apology was to the "many" who experienced it. As reported, it did not name the communities the posts targeted.</td>
+                <td><span class="study-verdict">LIMITED</span></td>
               </tr>
               <tr>
                 <td>Warmth</td>
                 <td>Is the tone of engagement humane?</td>
-                <td>Technical, minimising language throughout; the register of a service outage, not a harm.</td>
-                <td><span class="study-verdict">ABSENT</span></td>
+                <td>It opened with a clear apology, four days after the posts. Most of the rest was a technical explanation.</td>
+                <td><span class="study-verdict">LIMITED</span></td>
               </tr>
               <tr>
                 <td>Courage</td>
@@ -199,7 +211,7 @@
             </tbody>
           </table>
         </div>
-        <p>The pattern matters more than any single row. A company can fail one virtue under pressure and remain a fundamentally serious actor. Failing all six in a single episode, in mutually reinforcing ways, is what Chun's framework would call a <strong>character finding</strong> — and character findings predict future behaviour in a way that incident post-mortems do not.</p>
+        <p>The pattern matters more than any single row. A company can fail one virtue under pressure and remain a fundamentally serious actor. Falling short on all six in a single episode, in mutually reinforcing ways, is what Chun's framework would call a <strong>character finding</strong> — and character findings predict future behaviour in a way that incident post-mortems do not.</p>
       </div>
     </section>
 
@@ -222,12 +234,12 @@
           <div class="study-callout-label">Key Takeaways</div>
           <ul class="study-list">
             <li><strong>Character is a leading indicator; compliance is a lagging one.</strong> The virtues a company displays under pressure predict its next incident better than its policy documents.</li>
-            <li><strong>"It was a bug" is an accountability decision,</strong> not a technical description. Watch who the subject of the apology's sentences is.</li>
+            <li><strong>"It was a bug" is an accountability decision,</strong> not a technical description. When an apology explains the cause, check whether a person or only the code is responsible.</li>
             <li><strong>Every virtue maps to a control.</strong> Virtue ethics isn't soft — it generates a concrete audit agenda: release governance, eval gates, kill-switch ownership, disclosure norms.</li>
           </ul>
         </div>
         <div class="study-note">
-          <p>Framework: Chun, R. — organisational virtue ethics; six-dimension virtue character scale (integrity, empathy, warmth, courage, conscientiousness, zeal). Incident details as publicly reported, July 2025. Analysis written as part of my MSc Management coursework at UCD Smurfit.</p>
+          <p>Framework: Chun, R. — organisational virtue ethics; six-dimension virtue character scale (integrity, empathy, warmth, courage, conscientiousness, zeal). Incident details as reported in July 2025 by NBC News, TechCrunch and CBS News. Analysis written as part of my MSc Management coursework at UCD Smurfit, and corrected in December 2026 to cover xAI's apology.</p>
         </div>
       </div>
     </section>
@@ -237,13 +249,13 @@
   <!-- ============ PAGER ============ -->
   <footer class="study-pager">
     <div class="study-pager-inner">
-      <a class="study-pager-link" href="compliance-layer.html">
+      <a class="study-pager-link" href="vision-qa.html">
         <span class="study-pager-dir">← Previous Case Study</span>
-        <span class="study-pager-title">Building the Compliance Layer</span>
-      </a>
-      <a class="study-pager-link is-next" href="vision-qa.html">
-        <span class="study-pager-dir">First Case Study →</span>
         <span class="study-pager-title">Vision QA on a Live Production Line</span>
+      </a>
+      <a class="study-pager-link is-next" href="compliance-layer.html">
+        <span class="study-pager-dir">Next Case Study →</span>
+        <span class="study-pager-title">Building the Compliance Layer</span>
       </a>
       <div class="study-pager-all">
         <a href="../index.html#work">↖ Back to all case studies</a>
@@ -253,6 +265,6 @@
 
 </div>
 
-<script type="module" src="../js/case-page.js?v=9"></script>
+<script type="module" src="../js/case-page.js?v=11"></script>
 </body>
 </html>

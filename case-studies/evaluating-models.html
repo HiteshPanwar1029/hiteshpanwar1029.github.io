@@ -4,7 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Evaluating What Models Don't Say — Case Study · Hitesh Panwar</title>
-  <meta name="description" content="Nine months evaluating frontier-model outputs for accuracy, bias, and reasoning quality — and what that taught me about the gap between what evals measure and what governance requires.">
+  <meta name="description" content="What evaluating AI model outputs for quality, safety and alignment since October 2025 taught me about the gap between what evals measure and what governance requires.">
+  <link rel="canonical" href="https://hiteshpanwar1029.github.io/case-studies/evaluating-models.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hiteshpanwar1029.github.io/case-studies/evaluating-models.html">
+  <meta property="og:site_name" content="Hitesh Panwar">
+  <meta property="og:title" content="Evaluating What Models Don't Say">
+  <meta property="og:description" content="Evaluation rubrics catch wrong answers but miss what a model leaves out, such as a safety warning.">
+  <meta property="og:image" content="https://hiteshpanwar1029.github.io/assets/previews/evaluating-models.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Evaluating what models don't say">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hiteshpanwar1029.github.io/assets/previews/evaluating-models.png">
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 
@@ -14,12 +26,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Styles (order matters: tokens → base → animations → sections → responsive → case-study) -->
-  <link rel="stylesheet" href="../css/tokens.css?v=9">
-  <link rel="stylesheet" href="../css/base.css?v=9">
-  <link rel="stylesheet" href="../css/animations.css?v=9">
-  <link rel="stylesheet" href="../css/sections.css?v=9">
-  <link rel="stylesheet" href="../css/responsive.css?v=9">
-  <link rel="stylesheet" href="../css/case-study.css?v=9">
+  <link rel="stylesheet" href="../css/tokens.css?v=11">
+  <link rel="stylesheet" href="../css/base.css?v=11">
+  <link rel="stylesheet" href="../css/animations.css?v=11">
+  <link rel="stylesheet" href="../css/sections.css?v=11">
+  <link rel="stylesheet" href="../css/responsive.css?v=11">
+  <link rel="stylesheet" href="../css/case-study.css?v=11">
 </head>
 <body>
 <div class="site">
@@ -60,7 +72,7 @@
       <div class="study-eyebrow reveal-up" data-reveal="up">
         <a href="../index.html#work">Case Studies</a>
         <span class="study-eyebrow-sep" aria-hidden="true">/</span>
-        <span>02 · 04</span>
+        <span>01 · 04</span>
       </div>
       <div class="study-tags reveal-up" data-reveal="up" data-delay="80">
         <span class="chip">GenAI Evaluation</span>
@@ -68,7 +80,7 @@
         <span class="chip">Outlier</span>
       </div>
       <h1 class="study-title reveal-up" data-reveal="up" data-delay="140">Evaluating What Models Don't Say</h1>
-      <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">Nine months scoring frontier-model outputs for accuracy, bias, and reasoning quality — and the uncomfortable lesson that the most consequential failures are the ones no rubric was pointed at.</p>
+      <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">Since October 2025 I have scored frontier-model outputs for quality, safety and alignment. The uncomfortable lesson is that the most consequential failures are the ones no rubric was pointed at.</p>
       <dl class="study-meta reveal-up" data-reveal="up" data-delay="300">
         <div>
           <dt>Role</dt>
@@ -76,11 +88,11 @@
         </div>
         <div>
           <dt>Duration</dt>
-          <dd>9 months (Oct 2025–Present)</dd>
+          <dd>October 2025 to present</dd>
         </div>
         <div>
           <dt>Focus</dt>
-          <dd>Accuracy · bias · reasoning quality</dd>
+          <dd>Quality · safety · alignment</dd>
         </div>
         <div>
           <dt>Context</dt>
@@ -101,7 +113,7 @@
           <span class="study-kicker-label">The Work</span>
         </div>
         <h2 class="study-h2">Evaluation is not reading outputs. It's disagreeing with them, systematically.</h2>
-        <p>For the past nine months my job was to be the adversarial reader frontier models don't otherwise get: scoring responses against rubrics, running pairwise comparisons between candidate outputs, probing with adversarial follow-ups, and annotating reasoning chains step by step to find where a correct-looking answer went wrong — or a wrong-looking one was actually right.</p>
+        <p>Since October 2025 my job has been to be the adversarial reader frontier models don't otherwise get: scoring responses against rubrics, running pairwise comparisons between candidate outputs, probing with adversarial follow-ups, and annotating reasoning chains step by step to find where a correct-looking answer went wrong — or a wrong-looking one was actually right.</p>
         <p>At volume — thousands of outputs across domains — the work changes how you read model text. You stop asking <em>"is this good?"</em> and start asking <strong>"what would have to be true for this to be wrong, and did the model rule that out or just not mention it?"</strong> That second question is where everything interesting in this case study lives.</p>
       </div>
     </section>
@@ -178,7 +190,7 @@
           </ul>
         </div>
         <div class="study-note">
-          <p>Experience: 9 months evaluating frontier-model outputs (accuracy, bias, reasoning quality) via Outlier and RWS Group. Regulatory references: EU AI Act Art. 14 (human oversight) and Art. 15 (accuracy, robustness and cybersecurity). Views are my own synthesis of the evaluation work, not any client's methodology.</p>
+          <p>Experience: evaluating frontier-model outputs for quality, safety and alignment since October 2025, at RWS Group and Outlier. Regulatory references: EU AI Act Art. 14 (human oversight) and Art. 15 (accuracy, robustness and cybersecurity). Views are my own synthesis of the evaluation work, not any client's methodology.</p>
         </div>
       </div>
     </section>
@@ -188,13 +200,13 @@
   <!-- ============ PAGER ============ -->
   <footer class="study-pager">
     <div class="study-pager-inner">
-      <a class="study-pager-link" href="vision-qa.html">
-        <span class="study-pager-dir">← Previous Case Study</span>
-        <span class="study-pager-title">Vision QA on a Live Production Line</span>
-      </a>
-      <a class="study-pager-link is-next" href="compliance-layer.html">
-        <span class="study-pager-dir">Next Case Study →</span>
+      <a class="study-pager-link" href="compliance-layer.html">
+        <span class="study-pager-dir">← Last Case Study</span>
         <span class="study-pager-title">Building the Compliance Layer</span>
+      </a>
+      <a class="study-pager-link is-next" href="vision-qa.html">
+        <span class="study-pager-dir">Next Case Study →</span>
+        <span class="study-pager-title">Vision QA on a Live Production Line</span>
       </a>
       <div class="study-pager-all">
         <a href="../index.html#work">↖ Back to all case studies</a>
@@ -204,6 +216,6 @@
 
 </div>
 
-<script type="module" src="../js/case-page.js?v=9"></script>
+<script type="module" src="../js/case-page.js?v=11"></script>
 </body>
 </html>
