@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CIPP/E Study Companion — Project · Hitesh Panwar</title>
   <meta name="description" content="CIPP/E Study Companion — an offline-first PWA built with Claude for IAPP CIPP/E exam prep. Spaced-repetition GDPR drills, installable on a phone, deployed via GitHub Pages.">
+  <link rel="canonical" href="https://hiteshpanwar1029.github.io/projects/cippe-companion.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hiteshpanwar1029.github.io/projects/cippe-companion.html">
+  <meta property="og:site_name" content="Hitesh Panwar">
+  <meta property="og:title" content="CIPP/E Study Companion">
+  <meta property="og:description" content="An offline study app for privacy exams, built with Claude.">
+  <meta property="og:image" content="https://hiteshpanwar1029.github.io/assets/previews/study-app.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A study app that knows what you are about to forget">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hiteshpanwar1029.github.io/assets/previews/study-app.png">
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 
@@ -14,13 +26,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Styles (order matters: tokens → base → animations → sections → responsive → case-study → project-page) -->
-  <link rel="stylesheet" href="../css/tokens.css?v=9">
-  <link rel="stylesheet" href="../css/base.css?v=9">
-  <link rel="stylesheet" href="../css/animations.css?v=9">
-  <link rel="stylesheet" href="../css/sections.css?v=9">
-  <link rel="stylesheet" href="../css/responsive.css?v=9">
-  <link rel="stylesheet" href="../css/case-study.css?v=9">
-  <link rel="stylesheet" href="../css/project-page.css?v=9">
+  <link rel="stylesheet" href="../css/tokens.css?v=11">
+  <link rel="stylesheet" href="../css/base.css?v=11">
+  <link rel="stylesheet" href="../css/animations.css?v=11">
+  <link rel="stylesheet" href="../css/sections.css?v=11">
+  <link rel="stylesheet" href="../css/responsive.css?v=11">
+  <link rel="stylesheet" href="../css/case-study.css?v=11">
+  <link rel="stylesheet" href="../css/project-page.css?v=11">
 </head>
 <body>
 <div class="site">
@@ -61,7 +73,7 @@
       <div class="study-eyebrow reveal-up" data-reveal="up">
         <a href="../index.html#projects">Projects</a>
         <span class="study-eyebrow-sep" aria-hidden="true">/</span>
-        <span>03 · 04</span>
+        <span>Study app</span>
       </div>
       <div class="study-tags reveal-up" data-reveal="up" data-delay="80">
         <span class="chip">GDPR</span>
@@ -88,6 +100,10 @@
           <dd>In daily use, on my phone</dd>
         </div>
       </dl>
+      <div class="study-links reveal-up" data-reveal="up" data-delay="340">
+        <a class="study-link" href="https://hiteshpanwar1029.github.io/CIPP-E-study-app/" target="_blank" rel="noopener">Open the app →</a>
+        <a class="study-link" href="https://github.com/HiteshPanwar1029/CIPP-E-study-app" target="_blank" rel="noopener">See the code →</a>
+      </div>
     </div>
   </header>
 
@@ -102,48 +118,24 @@
           <span class="study-kicker-label">The Product</span>
         </div>
         <h2 class="study-h2">A study tool that fits in a commute.</h2>
-        <div class="shots">
-          <figure class="shot shot--wide">
-            <div class="shot-chrome" aria-hidden="true">
-              <span class="shot-dot"></span><span class="shot-dot"></span><span class="shot-dot"></span>
-              <span class="shot-url">cippe-companion / drill</span>
-            </div>
+        <div class="shots shots--phone">
+          <figure class="shot">
             <div class="shot-body">
-              <img src="../assets/projects/cippe-01.png" alt="CIPP/E Study Companion drill screen with spaced-repetition queue" onerror="this.closest('.shot').classList.add('is-empty')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-badge">Screenshot coming soon</span>
-                <span class="shot-ph-text">The drill screen — spaced-repetition queue with due-today indicators.</span>
-              </div>
+              <img src="../assets/projects/cippe-01.png" width="780" height="1400" loading="lazy" alt="A practice question in the study app with four answers to choose from">
             </div>
-            <figcaption class="shot-caption"><strong>Drill</strong> — the spaced-repetition queue, with due-today indicators.</figcaption>
+            <figcaption class="shot-caption"><strong>Drill</strong> — one question at a time, picked by the app.</figcaption>
           </figure>
           <figure class="shot">
-            <div class="shot-chrome" aria-hidden="true">
-              <span class="shot-dot"></span><span class="shot-dot"></span><span class="shot-dot"></span>
-              <span class="shot-url">cippe-companion / modules</span>
-            </div>
             <div class="shot-body">
-              <img src="../assets/projects/cippe-02.png" alt="CIPP/E Study Companion modules and mobile tab bar" onerror="this.closest('.shot').classList.add('is-empty')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-badge">Screenshot coming soon</span>
-                <span class="shot-ph-text">GDPR topic modules behind a mobile tab bar.</span>
-              </div>
+              <img src="../assets/projects/cippe-02.png" width="780" height="1400" loading="lazy" alt="The Learn screen, showing how much of the exam has been covered">
             </div>
-            <figcaption class="shot-caption"><strong>Modules</strong> — GDPR topic areas behind a thumb-sized tab bar.</figcaption>
+            <figcaption class="shot-caption"><strong>Learn</strong> — short explanations with the law behind them.</figcaption>
           </figure>
           <figure class="shot">
-            <div class="shot-chrome" aria-hidden="true">
-              <span class="shot-dot"></span><span class="shot-dot"></span><span class="shot-dot"></span>
-              <span class="shot-url">cippe-companion / progress</span>
-            </div>
             <div class="shot-body">
-              <img src="../assets/projects/cippe-03.png" alt="CIPP/E Study Companion progress view" onerror="this.closest('.shot').classList.add('is-empty')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-badge">Screenshot coming soon</span>
-                <span class="shot-ph-text">The progress view — mastered, due, and weak areas.</span>
-              </div>
+              <img src="../assets/projects/cippe-03.png" width="780" height="1400" loading="lazy" alt="The dashboard, showing cards due today, reviews logged and day streak">
             </div>
-            <figcaption class="shot-caption"><strong>Progress</strong> — what's mastered, what's due, what's weak.</figcaption>
+            <figcaption class="shot-caption"><strong>Dashboard</strong> — what is due, and how far along I am.</figcaption>
           </figure>
         </div>
       </div>
@@ -295,6 +287,6 @@
 
 </div>
 
-<script type="module" src="../js/case-page.js?v=9"></script>
+<script type="module" src="../js/case-page.js?v=11"></script>
 </body>
 </html>

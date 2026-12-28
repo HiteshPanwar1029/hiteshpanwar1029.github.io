@@ -4,7 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JobPilot — Project · Hitesh Panwar</title>
-  <meta name="description" content="JobPilot — an AI job-search command center built with Claude. Agents scan the Irish market daily, score every role against my profile, and feed a live application pipeline.">
+  <meta name="description" content="JobPilot is my AI job-search app, built with Claude. It collects postings daily, checks each against my requirements, and suggests only the few worth applying to.">
+  <link rel="canonical" href="https://hiteshpanwar1029.github.io/projects/jobpilot.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hiteshpanwar1029.github.io/projects/jobpilot.html">
+  <meta property="og:site_name" content="Hitesh Panwar">
+  <meta property="og:title" content="JobPilot">
+  <meta property="og:description" content="An AI job-search app, built with Claude, that suggests only the few jobs worth applying to.">
+  <meta property="og:image" content="https://hiteshpanwar1029.github.io/assets/previews/jobpilot.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JobPilot: fewer applications, better chosen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hiteshpanwar1029.github.io/assets/previews/jobpilot.png">
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 
@@ -14,13 +26,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Styles (order matters: tokens → base → animations → sections → responsive → case-study → project-page) -->
-  <link rel="stylesheet" href="../css/tokens.css?v=9">
-  <link rel="stylesheet" href="../css/base.css?v=9">
-  <link rel="stylesheet" href="../css/animations.css?v=9">
-  <link rel="stylesheet" href="../css/sections.css?v=9">
-  <link rel="stylesheet" href="../css/responsive.css?v=9">
-  <link rel="stylesheet" href="../css/case-study.css?v=9">
-  <link rel="stylesheet" href="../css/project-page.css?v=9">
+  <link rel="stylesheet" href="../css/tokens.css?v=11">
+  <link rel="stylesheet" href="../css/base.css?v=11">
+  <link rel="stylesheet" href="../css/animations.css?v=11">
+  <link rel="stylesheet" href="../css/sections.css?v=11">
+  <link rel="stylesheet" href="../css/responsive.css?v=11">
+  <link rel="stylesheet" href="../css/case-study.css?v=11">
+  <link rel="stylesheet" href="../css/project-page.css?v=11">
 </head>
 <body>
 <div class="site">
@@ -61,15 +73,15 @@
       <div class="study-eyebrow reveal-up" data-reveal="up">
         <a href="../index.html#projects">Projects</a>
         <span class="study-eyebrow-sep" aria-hidden="true">/</span>
-        <span>01 · 04</span>
+        <span>JobPilot</span>
       </div>
       <div class="study-tags reveal-up" data-reveal="up" data-delay="80">
         <span class="chip">Claude Agents</span>
         <span class="chip">Scheduled Automation</span>
         <span class="chip">Job Intelligence</span>
       </div>
-      <h1 class="study-title reveal-up" data-reveal="up" data-delay="140">JobPilot — the job hunt, on autopilot.</h1>
-      <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">A Claude agent scans the Irish job market every morning, scores each role against my profile, and files the results into a dashboard. I still write the applications — I just stopped hunting for them.</p>
+      <h1 class="study-title reveal-up" data-reveal="up" data-delay="140">JobPilot — fewer applications, better chosen.</h1>
+      <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">An app that collects job postings every day, filters out the ones that don't fit, and puts a short list in front of me. I designed it and built it with Claude. I still decide what to apply for, and I send every application myself.</p>
       <dl class="study-meta reveal-up" data-reveal="up" data-delay="300">
         <div>
           <dt>Role</dt>
@@ -77,11 +89,11 @@
         </div>
         <div>
           <dt>Stack</dt>
-          <dd>Vanilla JS dashboard · JSON data store · Claude agents</dd>
+          <dd>Python · Flask · SQLite · JavaScript · Claude agents</dd>
         </div>
         <div>
           <dt>Cadence</dt>
-          <dd>Runs daily, unattended, on a schedule</dd>
+          <dd>Runs daily on a schedule</dd>
         </div>
         <div>
           <dt>Status</dt>
@@ -101,51 +113,40 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">The Product</span>
         </div>
-        <h2 class="study-h2">One dashboard. The entire job hunt.</h2>
+        <h2 class="study-h2">One dashboard for the whole search.</h2>
         <div class="shots">
           <figure class="shot shot--wide">
             <div class="shot-chrome" aria-hidden="true">
               <span class="shot-dot"></span><span class="shot-dot"></span><span class="shot-dot"></span>
-              <span class="shot-url">jobpilot / pipeline</span>
+              <span class="shot-url">jobpilot / home</span>
             </div>
             <div class="shot-body">
-              <img src="../assets/projects/jobpilot-01.png" alt="JobPilot pipeline — location-grouped application board" onerror="this.closest('.shot').classList.add('is-empty')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-badge">Screenshot coming soon</span>
-                <span class="shot-ph-text">The pipeline board — every application, grouped by location and stage.</span>
-              </div>
+              <img src="../assets/projects/jobpilot-01.png" width="1440" height="900" loading="lazy" alt="JobPilot home screen with counts, jobs scored 4.0 or higher to apply for, and a shortlist to evaluate">
             </div>
-            <figcaption class="shot-caption"><strong>Pipeline</strong> — every application, grouped by location, from "found" to "offer".</figcaption>
+            <figcaption class="shot-caption"><strong>Home</strong> — what to apply for today, and what still needs evaluating.</figcaption>
           </figure>
           <figure class="shot">
             <div class="shot-chrome" aria-hidden="true">
               <span class="shot-dot"></span><span class="shot-dot"></span><span class="shot-dot"></span>
-              <span class="shot-url">jobpilot / analysis</span>
+              <span class="shot-url">jobpilot / jobs</span>
             </div>
             <div class="shot-body">
-              <img src="../assets/projects/jobpilot-02.png" alt="JobPilot role-fit analysis with ATS score and gap report" onerror="this.closest('.shot').classList.add('is-empty')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-badge">Screenshot coming soon</span>
-                <span class="shot-ph-text">A role-fit analysis with ATS score and gap report.</span>
-              </div>
+              <img src="../assets/projects/jobpilot-02.png" width="1440" height="900" loading="lazy" alt="JobPilot job list grouped by how recently each job was posted">
             </div>
-            <figcaption class="shot-caption"><strong>Deep analysis</strong> — fit score, ATS readiness, gaps, interview prep.</figcaption>
+            <figcaption class="shot-caption"><strong>Jobs</strong> — every open posting, newest groups first.</figcaption>
           </figure>
           <figure class="shot">
             <div class="shot-chrome" aria-hidden="true">
               <span class="shot-dot"></span><span class="shot-dot"></span><span class="shot-dot"></span>
-              <span class="shot-url">jobpilot / keywords</span>
+              <span class="shot-url">jobpilot / applications</span>
             </div>
             <div class="shot-body">
-              <img src="../assets/projects/jobpilot-03.png" alt="JobPilot keyword gap and networking panels" onerror="this.closest('.shot').classList.add('is-empty')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-badge">Screenshot coming soon</span>
-                <span class="shot-ph-text">Keyword gaps and networking suggestions.</span>
-              </div>
+              <img src="../assets/projects/jobpilot-03.png" width="1440" height="900" loading="lazy" alt="JobPilot applications table with status and next action dates">
             </div>
-            <figcaption class="shot-caption"><strong>Keyword &amp; networking</strong> — what the market asks for vs. what my CV says.</figcaption>
+            <figcaption class="shot-caption"><strong>Applications</strong> — status and the next follow-up date.</figcaption>
           </figure>
         </div>
+        <p class="shots-note">These screens show the real app with made-up employers and jobs, because the real data is private.</p>
       </div>
     </section>
 
@@ -169,12 +170,13 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">What It Does</span>
         </div>
-        <h2 class="study-h2">An agent that hunts while I sleep.</h2>
+        <h2 class="study-h2">It narrows hundreds of postings down to a few.</h2>
         <ul class="study-list">
-          <li><strong>Daily automated scans.</strong> A scheduled Claude agent sweeps the market every morning for roles matching my profile — AI governance, data, analyst and graduate tracks — and files what it finds into the dashboard.</li>
-          <li><strong>Deep role-fit analysis.</strong> Each promising role gets a structured report: fit score, role-fit narrative, ATS readiness, keyword gaps to address, and tailored interview-prep questions.</li>
-          <li><strong>A live pipeline.</strong> Applications grouped by location and stage, with expired-listing handling, internship filters, experience-level filters, and manual add-a-job for roles found in the wild.</li>
-          <li><strong>Keyword intelligence.</strong> Aggregated across every analysed role: which skills the market keeps asking for that my CV under-sells — feeding directly back into how I position myself.</li>
+          <li><strong>Collects.</strong> Every day it gathers new postings from job boards and company career sites, with their full descriptions and posting dates.</li>
+          <li><strong>Filters.</strong> Each posting is checked against 28 requirements and 6 deal-breakers, such as a language I don't speak or a role that is too senior.</li>
+          <li><strong>Evaluates.</strong> The best five fresh matches get a detailed review and a score from 1 to 5. Only jobs at 4.0 or higher are suggested to me.</li>
+          <li><strong>Prepares.</strong> For those, it drafts a tailored CV from bullet points I have already approved. A check refuses any number that isn't in my fact sheet.</li>
+          <li><strong>Follows up.</strong> It tracks each application, reminds me when to follow up, and spots replies from employers.</li>
         </ul>
       </div>
     </section>
@@ -186,9 +188,9 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">Built With Claude</span>
         </div>
-        <h2 class="study-h2">Claude is the engine — and the co-engineer.</h2>
-        <p>JobPilot runs on <strong>scheduled Claude agent tasks</strong>: the same agent that helped design and build the dashboard executes the daily scans and writes each analysis as structured JSON the dashboard renders. Designing those schemas — what a "fit score" must contain to be trustworthy, how a gap report should be phrased to be actionable — was prompt engineering as product design.</p>
-        <p>It also gave me a genuinely production-flavoured incident: a new analysis schema ("Deep Analysis v1") started landing alongside the old format, and the dashboard — which assumed one shape — crashed on render. The fix was a <strong>normalisation layer at the data boundary</strong> that converts every schema version into one canonical shape, unit-tested against all 40+ real analyses. Schema versioning, data contracts, graceful degradation: the exact disciplines AI governance frameworks ask of production ML systems, learned on my own stack first.</p>
+        <h2 class="study-h2">Claude helped build it, and does the reading.</h2>
+        <p>JobPilot runs on <strong>scheduled Claude agent tasks</strong>: ordinary Python code does the collecting, filtering and storing, and Claude does the steps that need judgement, such as reading a job advert closely and comparing it with my experience. Each evaluation has to follow a fixed format, and the app rejects any that make claims without evidence.</p>
+        <p>An early version taught me why that matters. A new analysis format started arriving alongside the old one, and the dashboard, which expected a single shape, crashed. The fix was a <strong>step that converts every version into one format</strong> as the data comes in.</p>
         <div class="study-quote">
           <p>"The best way to understand what governing an AI system takes is to be the one who has to trust its outputs every morning."</p>
         </div>
@@ -208,10 +210,10 @@
             <div class="proj-tech-col-label">Technology</div>
             <div class="proj-tech-chips">
               <span class="chip">Claude agents &amp; scheduling</span>
-              <span class="chip">Structured JSON outputs</span>
-              <span class="chip">Vanilla JS dashboard</span>
-              <span class="chip">Local JSON data store</span>
-              <span class="chip">Zero external services</span>
+              <span class="chip">Python &amp; Flask</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">JavaScript dashboard</span>
+              <span class="chip">Gmail &amp; job board connectors</span>
             </div>
           </div>
           <div>
@@ -220,7 +222,7 @@
               <span class="chip">Prompt &amp; schema engineering</span>
               <span class="chip">Data contracts &amp; versioning</span>
               <span class="chip">Automation ops</span>
-              <span class="chip">ATS / keyword analytics</span>
+              <span class="chip">Human review by design</span>
               <span class="chip">Product thinking</span>
             </div>
           </div>
@@ -235,22 +237,22 @@
           <span class="study-kicker-rule" aria-hidden="true"></span>
           <span class="study-kicker-label">Outcome</span>
         </div>
-        <h2 class="study-h2">Hours of admin became minutes of triage.</h2>
+        <h2 class="study-h2">I read a short list instead of the whole market.</h2>
         <div class="proj-outcomes">
           <div class="proj-outcome">
-            <div class="proj-outcome-num"><span data-count="40">40</span><span class="accent-text">+</span></div>
-            <div class="proj-outcome-label">AI role-fit analyses generated</div>
+            <div class="proj-outcome-num"><span data-count="28">28</span></div>
+            <div class="proj-outcome-label">Requirement checks per posting</div>
           </div>
           <div class="proj-outcome">
-            <div class="proj-outcome-num"><span data-count="7">7</span><span class="accent-text">/7</span></div>
-            <div class="proj-outcome-label">Days a week the market gets scanned</div>
+            <div class="proj-outcome-num"><span data-count="6">6</span></div>
+            <div class="proj-outcome-label">Deal-breakers that rule a job out</div>
           </div>
           <div class="proj-outcome">
-            <div class="proj-outcome-num"><span data-count="1">1</span></div>
-            <div class="proj-outcome-label">View of the entire pipeline</div>
+            <div class="proj-outcome-num">4.0<span class="accent-text">/5</span></div>
+            <div class="proj-outcome-label">Score a job needs before I apply</div>
           </div>
         </div>
-        <p>Every application decision now starts from evidence: a scored fit, a named gap, a prepared question list. The tool doesn't apply for me — it makes sure that when I do, it's the <strong>right role, with the right CV, for the right reasons</strong>.</p>
+        <p>I changed the approach in October 2026. I had been sending many applications from a long keyword-ranked list. Now the app picks five jobs to look at closely and suggests only the strongest. It never applies for me.</p>
       </div>
     </section>
 
@@ -271,7 +273,7 @@
           </ul>
         </div>
         <div class="study-note">
-          <p>Privacy by design: everything — CV, analyses, pipeline — lives locally. No third-party trackers, no data leaving the machine. Art. 5(1)(c) isn't just something I study.</p>
+          <p>Privacy: the database, my CVs and my application history stay on my laptop. Job adverts and facts from my CV are sent to Claude, because it does the reading. I also ran a GDPR impact assessment (DPIA) on the system, and I can delete everything it holds about any job.</p>
         </div>
       </div>
     </section>
@@ -297,6 +299,6 @@
 
 </div>
 
-<script type="module" src="../js/case-page.js?v=9"></script>
+<script type="module" src="../js/case-page.js?v=11"></script>
 </body>
 </html>
