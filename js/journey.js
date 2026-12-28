@@ -39,7 +39,7 @@ const PHASES = [
   {
     kicker: 'PHASE 04 · BUILDING & EVALUATING — 2026–PRESENT',
     title: 'Building AI tools and evaluating AI models',
-    desc: 'I build my own tools with Claude Code: a job search automation, a PowerPoint add-in that changes slides by voice, and two study apps. Since late 2025 I have also been checking AI model outputs for accuracy, bias and reasoning, first at RWS Group and now at Outlier.',
+    desc: 'I build my own tools with Claude Code: a job search automation, a PowerPoint add-in that changes slides by voice, and two study apps. Since October 2025 I have also been evaluating AI model outputs for quality, safety and alignment, first at RWS Group and now at Outlier.',
     carry: 'Hands-on experience with AI tools',
     cta: true
   }

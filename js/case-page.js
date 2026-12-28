@@ -9,11 +9,11 @@
    subpages — content is readable immediately.
    ============================================================ */
 
-import { initScroll } from './scroll.js?v=9';
-import { initCursorGlow } from './cursor-glow.js?v=9';
-import { initCounters } from './counters.js?v=9';
-import { INTRO_SEEN_KEY } from './loader.js?v=9';
-import { initAnalytics } from './analytics.js?v=9';
+import { initScroll } from './scroll.js?v=11';
+import { initCursorGlow } from './cursor-glow.js?v=11';
+import { initCounters } from './counters.js?v=11';
+import { INTRO_SEEN_KEY } from './loader.js?v=11';
+import { initAnalytics } from './analytics.js?v=11';
 
 function init() {
   // Visiting any subpage counts as having "seen" the site intro, so

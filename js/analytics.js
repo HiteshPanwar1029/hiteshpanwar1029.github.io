@@ -18,9 +18,11 @@
      (Settings -> Data collection), so those tables stay empty.
 
    WHAT IS NOT STORED, EVER
-     No IP address. No User-Agent string. No tracker ID. And
-     nothing at all is written to your device — no cookies, no
-     localStorage, no sessionStorage, no cache entries. Repeat
+     No IP address. No User-Agent string. No tracker ID. And this
+     counter writes nothing to your device — no cookies, no
+     localStorage, no sessionStorage, no cache entries. (The site
+     itself keeps two session flags, set in loader.js and
+     governance.js. Neither is used for counting.) Repeat
      visits are de-duplicated with a hash that lives in server
      memory for eight hours and is never written to disk.
 
@@ -54,7 +56,7 @@
    loaded and no request is made. So the site is safe to ship
    either way.
    ------------------------------------------------------------ */
-const SITE_CODE = 'https://hiteshpanwar.goatcounter.com/count" async src="//gc.zgo.at/count.js';
+const SITE_CODE = 'hiteshpanwar';
 
 /* Send only the path. Empty strings are respected by count.js —
    only null/undefined fall back to the default, so these two
