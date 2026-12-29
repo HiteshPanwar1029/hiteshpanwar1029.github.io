@@ -7,6 +7,7 @@
 ## Where to start
 
 - [Evaluating AI model outputs](https://hiteshpanwar1029.github.io/case-studies/evaluating-models.html): how AI models get things wrong, and which mistakes are easy to miss
+- [How AI search is assisting scammers](https://hiteshpanwar1029.github.io/case-studies/ai-search-assisting-scammers.html): fake helplines in AI answers, and the test I am building to measure them (in progress)
 - [Vision QA on a live production line](https://hiteshpanwar1029.github.io/case-studies/vision-qa.html): the computer vision project that cut defect escapes by 60%
 - [JobPilot](https://hiteshpanwar1029.github.io/projects/jobpilot.html): the job search tool I use every day
 

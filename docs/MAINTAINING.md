@@ -27,7 +27,7 @@ engine — it's just static files a browser can serve directly.
 │   ├── case-studies.js   # horizontal drag-to-scroll (desktop) + touch fallback
 │   ├── neural-network.js # skill → output diagram, signal pulses, mobile fallback
 │   └── counters.js       # stat count-up animation
-├── case-studies/         # long-form work write-ups (4)
+├── case-studies/         # long-form work write-ups (5)
 ├── projects/             # per-project deep dives (4)
 ├── assets/               # favicon + room for images/icons
 └── README.md

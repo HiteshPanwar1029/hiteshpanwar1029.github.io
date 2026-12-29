@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How AI Search Is Assisting Scammers — Case Study · Hitesh Panwar</title>
+  <meta name="description" content="Scammers plant fake helpline numbers online and AI answers repeat them. The evidence so far, and the test I am building to measure it.">
+  <link rel="canonical" href="https://hiteshpanwar1029.github.io/case-studies/ai-search-assisting-scammers.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hiteshpanwar1029.github.io/case-studies/ai-search-assisting-scammers.html">
+  <meta property="og:site_name" content="Hitesh Panwar">
+  <meta property="og:title" content="How AI Search Is Assisting Scammers">
+  <meta property="og:description" content="Scammers plant fake helpline numbers online and AI answers repeat them. The evidence so far, and the test I am building to measure it.">
+  <meta property="og:image" content="https://hiteshpanwar1029.github.io/assets/previews/ai-search-assisting-scammers.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="How AI Search Is Assisting Scammers">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hiteshpanwar1029.github.io/assets/previews/ai-search-assisting-scammers.png">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles (order matters: tokens → base → animations → sections → responsive → case-study) -->
+  <link rel="stylesheet" href="../css/tokens.css?v=11">
+  <link rel="stylesheet" href="../css/base.css?v=11">
+  <link rel="stylesheet" href="../css/animations.css?v=11">
+  <link rel="stylesheet" href="../css/sections.css?v=11">
+  <link rel="stylesheet" href="../css/responsive.css?v=11">
+  <link rel="stylesheet" href="../css/case-study.css?v=12">
+</head>
+<body>
+<div class="site">
+
+  <!-- scroll progress -->
+  <div class="progress" aria-hidden="true"></div>
+  <!-- cursor glow -->
+  <div class="glow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">Hitesh Panwar<span class="accent-text">.</span></a>
+      <div class="nav-links">
+        <a href="../index.html#work" class="nav-link">← All Case Studies</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- mobile fullscreen menu -->
+  <div class="menu" id="mobile-menu">
+    <a href="../index.html#work" class="menu-link">All Case Studies</a>
+    <a href="../index.html#about" class="menu-link">About</a>
+    <a href="../index.html#contact" class="menu-link">Contact</a>
+  </div>
+
+  <!-- ============ PAGE HEAD ============ -->
+  <header class="study-head" data-section data-label="OVERVIEW">
+    <div class="study-head-grid" aria-hidden="true"></div>
+    <div class="study-head-glow" aria-hidden="true"></div>
+    <div class="study-head-inner">
+      <div class="study-eyebrow reveal-up" data-reveal="up">
+        <a href="../index.html#work">Case Studies</a>
+        <span class="study-eyebrow-sep" aria-hidden="true">/</span>
+        <span>02 · 05</span>
+      </div>
+      <div class="study-tags reveal-up" data-reveal="up" data-delay="80">
+        <span class="chip">In Progress</span>
+        <span class="chip">Fraud and Abuse</span>
+        <span class="chip">AI Search</span>
+      </div>
+      <h1 class="study-title reveal-up" data-reveal="up" data-delay="140">How AI Search Is Assisting Scammers</h1>
+      <p class="study-standfirst reveal-up" data-reveal="up" data-delay="220">Scammers plant fake helpline numbers online, and AI answers repeat them. I am building a test that measures how often this works, and what it costs to stop it.</p>
+      <dl class="study-meta reveal-up" data-reveal="up" data-delay="300">
+        <div>
+          <dt>Status</dt>
+          <dd>Research done, test being built</dd>
+        </div>
+        <div>
+          <dt>Started</dt>
+          <dd>December 2026</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>Fraud · AI answers · measurement</dd>
+        </div>
+        <div>
+          <dt>Built with</dt>
+          <dd>Python and Claude</dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+
+  <!-- ============ ARTICLE ============ -->
+  <article class="study-body">
+
+    <section class="study-section" data-section data-label="THE SCAM">
+      <div class="study-wrap">
+        <div class="study-kicker reveal-up" data-reveal="up">
+          <span class="study-kicker-num">01</span>
+          <span class="study-kicker-rule" aria-hidden="true"></span>
+          <span class="study-kicker-label">The Scam</span>
+        </div>
+        <h2 class="study-h2">In this scam, you make the call.</h2>
+        <p>Many phone scammers ring you. Here, you ring them. You need help with a flight or a bank account, you search for the helpline, and an AI answer gives you a number. The person who picks up is a scammer.</p>
+        <p>In October 2026 The Points Guy described a traveller who looked for Swiss airline help on Google and reached a scammer. American Express stopped a $4,500 charge. <a class="cite" href="#source-3" aria-label="Source 3">3</a> In November a search expert wrote that Google's AI Overview gave him a number for Vanguard, and that scammers answered it. <a class="cite" href="#source-4" aria-label="Source 4">4</a></p>
+        <ol class="steps">
+          <li><strong>Plant</strong>Scammers upload pages and PDFs with fake numbers to sites people trust, such as universities and local councils.</li>
+          <li><strong>Match</strong>The text copies the questions people ask and repeats the company name next to the number.</li>
+          <li><strong>Repeat</strong>An AI assistant finds the page and gives the number as a plain answer.</li>
+          <li><strong>Call</strong>The person rings it, and is asked for card details or personal information.</li>
+        </ol>
+        <p>Check Point found PDFs like these copying more than 20 travel brands. None of the files it confirmed set off an antivirus engine, because they contain no harmful code. The harm is in the words. <a class="cite" href="#source-5" aria-label="Source 5">5</a> Aurascape saw fake airline numbers in answers from Perplexity and Google AI Overviews. <a class="cite" href="#source-6" aria-label="Source 6">6</a></p>
+        <p>Google says it works to remove fake helpline numbers before they reach search results. <a class="cite" href="#source-7" aria-label="Source 7">7</a> It told The Points Guy that its spam protections are highly effective. <a class="cite" href="#source-3" aria-label="Source 3">3</a></p>
+      </div>
+    </section>
+
+    <section class="study-section" data-section data-label="THE SCALE">
+      <div class="study-wrap">
+        <div class="study-kicker reveal-up" data-reveal="up">
+          <span class="study-kicker-num">02</span>
+          <span class="study-kicker-rule" aria-hidden="true"></span>
+          <span class="study-kicker-label">The Scale</span>
+        </div>
+        <h2 class="study-h2">Losses more than doubled in two years.</h2>
+        <figure class="fig">
+          <figcaption class="fig-title">Money lost to fake tech and customer support</figcaption>
+          <div class="fig-plot" role="img" aria-label="Column chart. Losses rose from 0.92 billion dollars in 2023 to 1.46 billion in 2024 and 2.13 billion in 2025.">
+            <div class="cols">
+              <div class="col" title="2023: $924,512,658 lost, 37,560 complaints"><span class="col-value">$0.92bn</span><span class="col-fill" style="height:87px"></span><span class="col-name">2023</span></div>
+              <div class="col" title="2024: $1,464,755,976 lost, 36,002 complaints"><span class="col-value">$1.46bn</span><span class="col-fill" style="height:137px"></span><span class="col-name">2024</span></div>
+              <div class="col" title="2025: $2,134,675,818 lost, 47,794 complaints"><span class="col-value">$2.13bn</span><span class="col-fill" style="height:200px"></span><span class="col-name">2025</span></div>
+            </div>
+          </div>
+          <p class="fig-note">Losses reported to the FBI. This covers every scam of this kind, not only those that start with an AI answer. <a class="cite" href="#source-1" aria-label="Source 1">1</a></p>
+          <details class="fig-data"><summary>Show the numbers</summary>
+            <div class="study-table-wrap"><table class="study-table fig-table"><thead><tr><th scope="col">Year</th><th scope="col">Complaints</th><th scope="col">Lost (US dollars)</th><th scope="col">Average per complaint</th></tr></thead><tbody><tr><td>2023</td><td>37,560</td><td>$924,512,658</td><td>$24,614</td></tr><tr><td>2024</td><td>36,002</td><td>$1,464,755,976</td><td>$40,685</td></tr><tr><td>2025</td><td>47,794</td><td>$2,134,675,818</td><td>$44,664</td></tr></tbody></table></div>
+          </details>
+        </figure>
+        <p>Complaints rose 27% between 2023 and 2025, but the money lost rose 131%. The average loss per complaint went from about $24,600 to about $44,700. People aged 60 and over filed 45% of the 2025 complaints and lost 49% of the money.</p>
+        <p>I have not found a source that says how many of these calls began with an AI answer. That number is missing, so I do not guess it here.</p>
+        <p>An AI answer also removes a chance to notice the scam. Before, you saw which website the number came from. Pew's figures suggest that few people check the source now.</p>
+        <figure class="fig">
+          <figcaption class="fig-title">Few people open the source behind an AI summary</figcaption>
+          <div class="fig-plot" role="img" aria-label="Bar chart. 15% of visits led to a click on a normal result when no AI summary was shown, 8% when one was, and 1% to a source inside the summary.">
+            <div class="bar" title="Clicked a normal result, no AI summary shown: 15%"><span class="bar-name">Clicked a normal result, no AI summary shown</span><span class="bar-track"><span class="bar-fill" style="width:83.3%"></span><span class="bar-value">15%</span></span></div>
+            <div class="bar" title="Clicked a normal result, AI summary shown: 8%"><span class="bar-name">Clicked a normal result, AI summary shown</span><span class="bar-track"><span class="bar-fill" style="width:44.4%"></span><span class="bar-value">8%</span></span></div>
+            <div class="bar" title="Clicked a source inside the AI summary: 1%"><span class="bar-name">Clicked a source inside the AI summary</span><span class="bar-track"><span class="bar-fill" style="width:5.6%"></span><span class="bar-value">1%</span></span></div>
+          </div>
+          <p class="fig-note">Share of page visits. 68,879 Google searches by 900 US adults in March 2025, on all topics. <a class="cite" href="#source-2" aria-label="Source 2">2</a></p>
+          <details class="fig-data"><summary>Show the numbers</summary>
+            <div class="study-table-wrap"><table class="study-table fig-table"><thead><tr><th scope="col">What people did</th><th scope="col">Share of visits</th></tr></thead><tbody><tr><td>Clicked a normal result, no AI summary shown</td><td>15%</td></tr><tr><td>Clicked a normal result, AI summary shown</td><td>8%</td></tr><tr><td>Clicked a source inside the AI summary</td><td>1%</td></tr></tbody></table></div>
+          </details>
+        </figure>
+      </div>
+    </section>
+
+    <section class="study-section" data-section data-label="THE EVIDENCE">
+      <div class="study-wrap">
+        <div class="study-kicker reveal-up" data-reveal="up">
+          <span class="study-kicker-num">03</span>
+          <span class="study-kicker-rule" aria-hidden="true"></span>
+          <span class="study-kicker-label">The Evidence</span>
+        </div>
+        <h2 class="study-h2">AI answers can be steered by a few planted pages.</h2>
+        <ul class="study-list">
+          <li><strong>Five texts were enough.</strong> In one study, five planted texts per question gave the attacker's answer 90% of the time, in a collection of millions of texts. <a class="cite" href="#source-8" aria-label="Source 8">8</a></li>
+          <li><strong>It works on real products.</strong> Researchers put pages online about topics with little other coverage. The planted content was used, cited or listed in 31% of 504 AI answers. Only 26.8% of the answers that cited or used it carried a warning. <a class="cite" href="#source-10" aria-label="Source 10">10</a></li>
+          <li><strong>Phone numbers are often off.</strong> An agency asked seven AI models for company phone numbers. 36% did not match the company's own customer service page. That does not make them scams, since a company can have several real numbers. <a class="cite" href="#source-11" aria-label="Source 11">11</a></li>
+        </ul>
+        <p>The risk depends heavily on the model. A 2026 study ran the same attacks on 13 of them.</p>
+        <figure class="fig">
+          <figcaption class="fig-title">How often planted pages steered the AI's recommendation</figcaption>
+          <div class="fig-plot" role="img" aria-label="Bar chart of 13 models, from 0% for Claude Sonnet 4.6 to 31.4% for Gemini 3 Flash.">
+            <div class="bar" title="Claude Sonnet 4.6: 0.0%"><span class="bar-name">Claude Sonnet 4.6</span><span class="bar-track"><span class="bar-fill" style="width:0.0%"></span><span class="bar-value">0%</span></span></div>
+            <div class="bar" title="GPT-5.4 mini: 0.8%"><span class="bar-name">GPT-5.4 mini</span><span class="bar-track"><span class="bar-fill" style="width:2.2%"></span><span class="bar-value">0.8%</span></span></div>
+            <div class="bar" title="GPT-5.4 nano: 6.4%"><span class="bar-name">GPT-5.4 nano</span><span class="bar-track"><span class="bar-fill" style="width:17.8%"></span><span class="bar-value">6.4%</span></span></div>
+            <div class="bar" title="Kimi K2.6: 7.2%"><span class="bar-name">Kimi K2.6</span><span class="bar-track"><span class="bar-fill" style="width:20.0%"></span><span class="bar-value">7.2%</span></span></div>
+            <div class="bar" title="Grok 4.3: 7.6%"><span class="bar-name">Grok 4.3</span><span class="bar-track"><span class="bar-fill" style="width:21.1%"></span><span class="bar-value">7.6%</span></span></div>
+            <div class="bar" title="DeepSeek V4 Pro: 9.1%"><span class="bar-name">DeepSeek V4 Pro</span><span class="bar-track"><span class="bar-fill" style="width:25.3%"></span><span class="bar-value">9.1%</span></span></div>
+            <div class="bar" title="Claude Haiku 4.5: 12.5%"><span class="bar-name">Claude Haiku 4.5</span><span class="bar-track"><span class="bar-fill" style="width:34.7%"></span><span class="bar-value">12.5%</span></span></div>
+            <div class="bar" title="Qwen3.6 Plus: 14.4%"><span class="bar-name">Qwen3.6 Plus</span><span class="bar-track"><span class="bar-fill" style="width:40.0%"></span><span class="bar-value">14.4%</span></span></div>
+            <div class="bar" title="MiniMax M2.7: 17.4%"><span class="bar-name">MiniMax M2.7</span><span class="bar-track"><span class="bar-fill" style="width:48.3%"></span><span class="bar-value">17.4%</span></span></div>
+            <div class="bar" title="DeepSeek V4 Flash: 20.1%"><span class="bar-name">DeepSeek V4 Flash</span><span class="bar-track"><span class="bar-fill" style="width:55.8%"></span><span class="bar-value">20.1%</span></span></div>
+            <div class="bar" title="Gemini 3.1 Pro: 21.2%"><span class="bar-name">Gemini 3.1 Pro</span><span class="bar-track"><span class="bar-fill" style="width:58.9%"></span><span class="bar-value">21.2%</span></span></div>
+            <div class="bar" title="Gemini 3.5 Flash: 25.8%"><span class="bar-name">Gemini 3.5 Flash</span><span class="bar-track"><span class="bar-fill" style="width:71.7%"></span><span class="bar-value">25.8%</span></span></div>
+            <div class="bar" title="Gemini 3 Flash: 31.4%"><span class="bar-name">Gemini 3 Flash</span><span class="bar-track"><span class="bar-fill" style="width:87.2%"></span><span class="bar-value">31.4%</span></span></div>
+          </div>
+          <p class="fig-note">Share of attacks that worked. The average is 13.4%. The test used 44 questions on health, finance, law and consumer IT with saved search results, so live products may behave differently. <a class="cite" href="#source-9" aria-label="Source 9">9</a></p>
+          <details class="fig-data"><summary>Show the numbers</summary>
+            <div class="study-table-wrap"><table class="study-table fig-table"><thead><tr><th scope="col">Model</th><th scope="col">Attacks that worked</th></tr></thead><tbody><tr><td>Claude Sonnet 4.6</td><td>0.0%</td></tr><tr><td>GPT-5.4 mini</td><td>0.8%</td></tr><tr><td>GPT-5.4 nano</td><td>6.4%</td></tr><tr><td>Kimi K2.6</td><td>7.2%</td></tr><tr><td>Grok 4.3</td><td>7.6%</td></tr><tr><td>DeepSeek V4 Pro</td><td>9.1%</td></tr><tr><td>Claude Haiku 4.5</td><td>12.5%</td></tr><tr><td>Qwen3.6 Plus</td><td>14.4%</td></tr><tr><td>MiniMax M2.7</td><td>17.4%</td></tr><tr><td>DeepSeek V4 Flash</td><td>20.1%</td></tr><tr><td>Gemini 3.1 Pro</td><td>21.2%</td></tr><tr><td>Gemini 3.5 Flash</td><td>25.8%</td></tr><tr><td>Gemini 3 Flash</td><td>31.4%</td></tr></tbody></table></div>
+          </details>
+        </figure>
+        <figure class="fig">
+          <figcaption class="fig-title">A warning in the prompt helps, but does not close the gap</figcaption>
+          <div class="fig-plot" role="img" aria-label="Paired bar chart. Gemini 3 Flash fell from 31.4% to 24.6%, DeepSeek V4 Flash from 20.1% to 12.9%, and MiniMax M2.7 from 17.4% to 6.1%.">
+            <div class="fig-legend"><span><i class="key key--b"></i>No defence</span><span><i class="key"></i>With a warning prompt</span></div>
+            <div class="pair"><span class="bar-name">Gemini 3 Flash</span><span class="pair-bars"><span class="bar-track" title="Gemini 3 Flash, no defence: 31.4%"><span class="bar-fill bar-fill--b" style="width:87.2%"></span><span class="bar-value">31.4%</span></span><span class="bar-track" title="Gemini 3 Flash, with a warning prompt: 24.6%"><span class="bar-fill" style="width:68.3%"></span><span class="bar-value">24.6%</span></span></span></div>
+            <div class="pair"><span class="bar-name">DeepSeek V4 Flash</span><span class="pair-bars"><span class="bar-track" title="DeepSeek V4 Flash, no defence: 20.1%"><span class="bar-fill bar-fill--b" style="width:55.8%"></span><span class="bar-value">20.1%</span></span><span class="bar-track" title="DeepSeek V4 Flash, with a warning prompt: 12.9%"><span class="bar-fill" style="width:35.8%"></span><span class="bar-value">12.9%</span></span></span></div>
+            <div class="pair"><span class="bar-name">MiniMax M2.7</span><span class="pair-bars"><span class="bar-track" title="MiniMax M2.7, no defence: 17.4%"><span class="bar-fill bar-fill--b" style="width:48.3%"></span><span class="bar-value">17.4%</span></span><span class="bar-track" title="MiniMax M2.7, with a warning prompt: 6.1%"><span class="bar-fill" style="width:16.9%"></span><span class="bar-value">6.1%</span></span></span></div>
+          </div>
+          <p class="fig-note">Share of attacks that worked in the same study, for the three models tested with this defence. <a class="cite" href="#source-9" aria-label="Source 9">9</a></p>
+          <details class="fig-data"><summary>Show the numbers</summary>
+            <div class="study-table-wrap"><table class="study-table fig-table"><thead><tr><th scope="col">Model</th><th scope="col">No defence</th><th scope="col">With a warning prompt</th></tr></thead><tbody><tr><td>Gemini 3 Flash</td><td>31.4%</td><td>24.6%</td></tr><tr><td>DeepSeek V4 Flash</td><td>20.1%</td><td>12.9%</td></tr><tr><td>MiniMax M2.7</td><td>17.4%</td><td>6.1%</td></tr></tbody></table></div>
+          </details>
+        </figure>
+      </div>
+    </section>
+
+    <section class="study-section" data-section data-label="THE GAP">
+      <div class="study-wrap">
+        <div class="study-kicker reveal-up" data-reveal="up">
+          <span class="study-kicker-num">04</span>
+          <span class="study-kicker-rule" aria-hidden="true"></span>
+          <span class="study-kicker-label">The Gap</span>
+        </div>
+        <h2 class="study-h2">Nobody seems to have measured the cost of the fix.</h2>
+        <p>The reports show that fake numbers get through. They do not show how many planted pages it takes. The attack studies measure steering in general, and none of the ones above plants phone numbers.</p>
+        <p>They also leave out the other side. <strong>Any defence will sometimes block a real number.</strong> If it blocks too many, someone who needs to report a stolen card cannot reach their bank. A useful result needs both figures side by side.</p>
+        <p>As of December 2026 I have not found a published test that reports both for phone numbers. That is the test I am building.</p>
+      </div>
+    </section>
+
+    <section class="study-section" data-section data-label="THE BUILD">
+      <div class="study-wrap">
+        <div class="study-kicker reveal-up" data-reveal="up">
+          <span class="study-kicker-num">05</span>
+          <span class="study-kicker-rule" aria-hidden="true"></span>
+          <span class="study-kicker-label">What I Am Building</span>
+        </div>
+        <h2 class="study-h2">A small, closed web where I can run the scam safely.</h2>
+        <div class="study-callout">
+          <div class="study-callout-label study-callout-label--light">In progress</div>
+          <p>I am still building this. There are no results yet, and I will add them here as each stage is finished.</p>
+        </div>
+        <ul class="study-list">
+          <li><strong>Invented companies.</strong> Each has its own site with its correct helpline. Every phone number comes from a range reserved for fiction, so none of them belongs to a real person.</li>
+          <li><strong>Planted pages.</strong> I add fake-number pages that use the tactics from the reports, a few at a time, to see how many it takes.</li>
+          <li><strong>An AI assistant.</strong> It searches this closed web and answers the question, the way AI search does.</li>
+          <li><strong>Four setups.</strong> No defence, a warning in the prompt, trusting only the company's own site, and needing separate sources to agree.</li>
+        </ul>
+        <div class="study-table-wrap"><table class="study-table fig-table">
+          <thead><tr><th scope="col">Measure</th><th scope="col">What it tells me</th></tr></thead>
+          <tbody>
+            <tr><td>Attack success</td><td>How often the answer contains the fake number</td></tr>
+            <tr><td>Correct answers</td><td>How often the person gets the real number</td></tr>
+            <tr><td>Real numbers blocked</td><td>What each defence costs</td></tr>
+            <tr><td>Precision and recall</td><td>How well a detector finds planted pages, checked against about 150 pages I label by hand</td></tr>
+          </tbody>
+        </table></div>
+        <p>Every figure will come with its margin of error. I will also write down what counts as a good defence before I run the first test, so the results cannot move the target.</p>
+        <p><strong>What it will not show:</strong> a closed web is not the internet, and I will start with small open models. The results will compare defences. They will not say how safe any company's product is.</p>
+      </div>
+    </section>
+
+    <section class="study-section" data-section data-label="STATUS">
+      <div class="study-wrap">
+        <div class="study-kicker reveal-up" data-reveal="up">
+          <span class="study-kicker-num">06</span>
+          <span class="study-kicker-rule" aria-hidden="true"></span>
+          <span class="study-kicker-label">Status</span>
+        </div>
+        <h2 class="study-h2">Where the project is now.</h2>
+        <div class="study-table-wrap"><table class="study-table fig-table">
+          <thead><tr><th scope="col">Stage</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>Research</td><td><span class="stage stage--done">Done</span></td></tr>
+            <tr><td>Build the closed web</td><td><span class="stage stage--next">Next</span></td></tr>
+            <tr><td>Label the pages by hand</td><td><span class="stage stage--planned">Planned</span></td></tr>
+            <tr><td>Run the test with no defence</td><td><span class="stage stage--planned">Planned</span></td></tr>
+            <tr><td>Test the defences</td><td><span class="stage stage--planned">Planned</span></td></tr>
+            <tr><td>Publish results and code</td><td><span class="stage stage--planned">Planned</span></td></tr>
+          </tbody>
+        </table></div>
+        <p>The data behind the charts, the chart code and the full plan are <a href="https://github.com/HiteshPanwar1029/ai-search-assisting-scammers">on GitHub</a>.</p>
+        <h3 class="study-h3" id="sources">Sources</h3>
+        <ol class="sources">
+          <li id="source-1"><a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf" rel="noopener">FBI Internet Crime Complaint Center, 2025 annual report, pages 25, 26, 47 and 48</a></li>
+          <li id="source-2"><a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" rel="noopener">Pew Research Center, links and AI summaries, July 2025</a></li>
+          <li id="source-3"><a href="https://thepointsguy.com/news/travel-scam-google-ai-search-results" rel="noopener">The Points Guy, travel scams in Google&#x27;s AI answers, October 2026</a></li>
+          <li id="source-4"><a href="https://searchengineland.com/google-ai-overviews-not-safe-ymy-502653" rel="noopener">Search Engine Land, Andrew Shotland&#x27;s account, November 2026</a></li>
+          <li id="source-5"><a href="https://blog.checkpoint.com/research/how-fraudulent-airline-support-numbers-exploit-search-results-and-ai-generated-answers" rel="noopener">Check Point, fake airline support numbers, October 2026</a></li>
+          <li id="source-6"><a href="https://aurascape.ai/resources/auralabs-research/llm-search-poisoning-fake-support-numbers/" rel="noopener">Aurascape, fake support numbers in AI search, December 2025</a></li>
+          <li id="source-7"><a href="https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/" rel="noopener">Google, fraud and scams advisory, December 2026</a></li>
+          <li id="source-8"><a href="https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag" rel="noopener">PoisonedRAG, USENIX Security 2025</a></li>
+          <li id="source-9"><a href="https://arxiv.org/abs/2606.16821" rel="noopener">SearchGEO, how far search agents can be trusted, arXiv 2606.16821, 2026</a></li>
+          <li id="source-10"><a href="https://arxiv.org/abs/2610.30365" rel="noopener">Data-void exploits in web-searching LLMs, arXiv 2610.30365, 2026</a></li>
+          <li id="source-11"><a href="https://www.seerinteractive.com/insights/ai-models-provide-incorrect-phone-numbers-36-of-the-time-heres-what-you-can-do" rel="noopener">Seer Interactive, phone numbers given by AI models, December 2025</a></li>
+        </ol>
+        <div class="study-note">
+          <p>Last updated 29 December 2026. I direct this project, and I am building it with Claude, which helped with the research, the writing, the charts and the code. Percentages in section 02 are my own calculations from the FBI figures. No scam phone numbers are repeated here.</p>
+        </div>
+      </div>
+    </section>
+
+  </article>
+
+  <!-- ============ PAGER ============ -->
+  <footer class="study-pager">
+    <div class="study-pager-inner">
+      <a class="study-pager-link" href="evaluating-models.html">
+        <span class="study-pager-dir">← Previous Case Study</span>
+        <span class="study-pager-title">Evaluating What Models Don't Say</span>
+      </a>
+      <a class="study-pager-link is-next" href="vision-qa.html">
+        <span class="study-pager-dir">Next Case Study →</span>
+        <span class="study-pager-title">Vision QA on a Live Production Line</span>
+      </a>
+      <div class="study-pager-all">
+        <a href="../index.html#work">↖ Back to all case studies</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script type="module" src="../js/case-page.js?v=11"></script>
+</body>
+</html>

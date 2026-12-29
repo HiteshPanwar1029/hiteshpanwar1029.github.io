@@ -346,3 +346,56 @@
   padding: 12px 18px; transition: border-color 0.2s ease, color 0.2s ease;
 }
 .study-link:hover, .study-link:focus-visible { border-color: var(--accent); }
+
+/* ---------- Charts, steps and sources (ai-search-assisting-scammers.html) ----------
+   Charts are plain HTML so the text stays readable on a phone. */
+.fig { --chart-a: #7c6cff; --chart-b: #e76624; margin: 40px 0; padding: 26px 28px 20px; background: var(--panel); border: 1px solid rgba(var(--fg-rgb), 0.1); border-radius: 2px; }
+.fig-title { font-weight: 600; font-size: 1.1rem; line-height: 1.35; color: var(--fg); margin-bottom: 22px; }
+.fig-plot { font-family: var(--font-body); font-size: 14px; line-height: 1.35; color: var(--fg); }
+.study-wrap .fig-note { font-size: 13.5px; line-height: 1.6; color: rgba(var(--fg-rgb), 0.7); margin: 20px 0 10px; }
+.bar, .pair { display: grid; grid-template-columns: 170px 1fr; gap: 14px; align-items: center; padding: 5px 0; }
+.pair { padding: 9px 0; }
+.pair-bars { display: grid; gap: 4px; }
+.bar-track { display: flex; align-items: center; gap: 9px; }
+.bar-fill { height: 16px; background: var(--chart-a); border-radius: 0 4px 4px 0; transition: filter 0.2s ease; }
+.bar-fill--b { background: var(--chart-b); }
+.bar:hover .bar-fill, .pair .bar-track:hover .bar-fill, .col:hover .col-fill { filter: brightness(1.25); }
+.fig-legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 12px; font-size: 13.5px; }
+.key { display: inline-block; width: 11px; height: 11px; border-radius: 2px; background: var(--chart-a); margin-right: 8px; }
+.key--b { background: var(--chart-b); }
+.cols { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; }
+.col { display: flex; flex-direction: column; align-items: center; }
+.col-value { font-weight: 600; font-size: 17px; margin-bottom: 8px; }
+.col-fill { width: 48px; background: var(--chart-a); border-radius: 4px 4px 0 0; transition: filter 0.2s ease; }
+.col-name { width: 100%; text-align: center; padding-top: 9px; border-top: 1px solid rgba(var(--fg-rgb), 0.25); color: rgba(var(--fg-rgb), 0.75); }
+.fig-data summary { cursor: pointer; font-family: var(--font-mono); font-size: 12px; color: var(--tan); padding: 6px 0; }
+.fig-data .study-table-wrap { margin: 12px 0 8px; }
+.fig-table { min-width: 0; }
+.fig-table td, .fig-table th { padding: 9px 14px; }
+.fig-table td:first-child { white-space: normal; }
+
+.study-callout-label--light { color: var(--tan); }
+.steps { list-style: none; counter-reset: step; margin: 34px 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.steps li { counter-increment: step; background: var(--panel); border: 1px solid rgba(var(--fg-rgb), 0.1); border-radius: 2px; padding: 18px 16px; font-family: var(--font-body); font-size: 14px; line-height: 1.55; color: rgba(var(--fg-rgb), 0.84); }
+.steps li::before { content: counter(step); display: block; font-family: var(--font-mono); font-size: 12px; color: var(--tan); margin-bottom: 8px; }
+.steps strong { display: block; font-family: var(--font-display); font-size: 16px; font-weight: 600; color: var(--fg); margin-bottom: 6px; }
+
+.study-wrap a.cite { display: inline-block; min-width: 18px; padding: 0 4px; margin-left: 3px; font-family: var(--font-mono); font-size: 11px; line-height: 18px; text-align: center; text-decoration: none; color: var(--fg); border: 1px solid rgba(var(--fg-rgb), 0.3); border-radius: 3px; vertical-align: 2px; }
+.study-wrap a.cite:hover { border-color: var(--tan); }
+.sources { margin: 0 0 10px; padding-left: 26px; }
+.sources li { font-family: var(--font-body); font-size: 15px; line-height: 1.6; padding: 5px 0 5px 4px; color: rgba(var(--fg-rgb), 0.7); scroll-margin-top: 90px; }
+.sources li:target { color: var(--fg); background: rgba(var(--signal-rgb), 0.22); }
+.sources a { color: var(--fg); text-decoration-color: rgba(var(--fg-rgb), 0.4); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.stage { font-family: var(--font-mono); font-size: 13px; color: rgba(var(--fg-rgb), 0.7); }
+.stage--done::before { content: "✓ "; }
+.stage--done, .stage--next { color: var(--fg); }
+.stage--next::before { content: "→ "; }
+
+@media (max-width: 768px) {
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .fig { padding: 20px 16px 14px; }
+  .bar, .pair { grid-template-columns: 1fr; gap: 4px; padding: 7px 0; }
+  .steps { grid-template-columns: 1fr; }
+}
